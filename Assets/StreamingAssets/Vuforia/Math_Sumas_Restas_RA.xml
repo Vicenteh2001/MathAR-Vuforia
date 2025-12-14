@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="T_NEXT" size="0.100000 0.150000" />
+    <ImageTarget name="T_RESP_BAD" size="0.100000 0.150000" />
+    <ImageTarget name="T_RESP_OK" size="0.100000 0.150000" />
+    <ImageTarget name="T_PREGUNTA" size="0.100000 0.150000" />
+  </Tracking>
+</QCARConfig>

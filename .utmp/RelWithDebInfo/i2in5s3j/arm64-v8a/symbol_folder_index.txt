@@ -1,0 +1,1 @@
+C:\Users\Golde\AR_Vuforia_Intro\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\i2in5s3j\obj\arm64-v8a
